@@ -1,0 +1,15 @@
+name: AGeneratory
+version: '1.0'
+main: pl.ageneratory.AGeneratory
+api-version: '1.21'
+commands:
+  ageneratory:
+    description: Panel admina generatorow
+    usage: /ageneratory [wand|stworz <nazwa>|reload]
+  ustawienia:
+    description: Ustawienia gracza
+  kasa:
+    description: Stan konta
+permissions:
+  ageneratory.admin:
+    default: op

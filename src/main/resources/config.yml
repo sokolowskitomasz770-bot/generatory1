@@ -1,0 +1,23 @@
+# Jesli masz np. EssentialsX, wpisz: "eco give {gracz} {kwota}"
+# Puste = wbudowana kasa (/kasa)
+komenda_kasy: ""
+blok_odnawiania: BEDROCK
+typy:
+  kamien:
+    blok: STONE
+    czas: 3
+    kasa: 1
+    xp: 0
+    szansa_x2: 5
+    wlaczony: true
+    wymaga_permisji: false
+    czasteczki: true
+  diament:
+    blok: DIAMOND_BLOCK
+    czas: 30
+    kasa: 50
+    xp: 5
+    szansa_x2: 2
+    wlaczony: true
+    wymaga_permisji: false
+    czasteczki: true
